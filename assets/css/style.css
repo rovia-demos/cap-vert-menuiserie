@@ -392,7 +392,7 @@ h1 em{color:var(--wood2)}
   .zone-grid,.devis-grid{grid-template-columns:1fr}
   .pin b{font-size:10.5px;padding:1px 6px}
   .pin.home b{font-size:12px}
-  .pin b u{display:none}
+  .pin.l b{display:none}
   .row2{grid-template-columns:1fr;gap:0}
   .foot{padding-bottom:110px}
   .foot-grid{grid-template-columns:1fr;gap:26px}
