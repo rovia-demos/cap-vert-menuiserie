@@ -251,6 +251,10 @@ h1 em{color:var(--wood2)}
 .pin i{width:12px;height:12px;border-radius:50%;background:var(--green);border:2.500px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.4);flex:none}
 .pin b{position:absolute;left:17px;white-space:nowrap;font-size:12.5px;font-weight:700;color:var(--green2);background:rgba(255,252,246,.92);padding:2px 8px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 .pin.l b{left:auto;right:17px}
+.pin b u{text-decoration:none}
+.pin.up b,.pin.down b{left:50%;transform:translateX(-50%)}
+.pin.up b{bottom:13px}
+.pin.down b{top:13px}
 .pin.home i{width:18px;height:18px;background:var(--wood);box-shadow:0 0 0 0 rgba(217,167,101,.7);animation:pulse2 2.4s infinite}
 .pin.home b{left:22px;font-size:14px;background:var(--green);color:#fff;padding:4px 11px}
 @keyframes pulse2{70%{box-shadow:0 0 0 16px rgba(217,167,101,0)}100%{box-shadow:0 0 0 0 rgba(217,167,101,0)}}
@@ -387,6 +391,7 @@ h1 em{color:var(--wood2)}
   .zone-grid,.devis-grid{grid-template-columns:1fr}
   .pin b{font-size:10.5px;padding:1px 6px}
   .pin.home b{font-size:12px}
+  .pin b u{display:none}
   .row2{grid-template-columns:1fr;gap:0}
   .foot{padding-bottom:110px}
   .foot-grid{grid-template-columns:1fr;gap:26px}
